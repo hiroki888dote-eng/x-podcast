@@ -1,0 +1,12 @@
+{
+  "title": "Xまとめ朝ラジオ",
+  "description": "気になる人のXの投稿を、毎朝日本語でまとめて読み上げる自分用ポッドキャスト",
+  "site_url": "https://hiroki888dote-eng.github.io/x-podcast",
+  "github_repo": "hiroki888dote-eng/x-podcast",
+  "voices": {
+    "main": "ja-JP-NanamiNeural",
+    "sub": "ja-JP-KeitaNeural"
+  },
+  "rate": "+10%",
+  "keep_episodes": 30
+}

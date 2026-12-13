@@ -1,0 +1,12 @@
+{
+  "_説明": "見たい人をここに追加します。handle は @ のあとの部分。about は読み上げで紹介するときの一言。",
+  "accounts": [
+    {
+      "handle": "poteto",
+      "name": "Lauren",
+      "about": "Reactチームなどで活躍してきたエンジニア",
+      "include_replies": false,
+      "include_reposts": true
+    }
+  ]
+}
